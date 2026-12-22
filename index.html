@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saran Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="#home" class="logo">
+            Saran <span>เว็บสะสมเกย์</span>
+        </a>
+
+        <i class="bx bx menu" id="menu icon"></i>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skill</a>
+            <a href="#project">Project</a>
+        </nav>
+
+        <button class="gradient-btn">Contact Me</button>
+
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Hi, It's <span>Saran</span></h1>
+            <h2>Game Developer & 3D Artist</h2>
+            <p>I create 3D models, game environments
+                and interactive experiences.</p>
+                <div class="social-icons">
+                <a href="https://www.instagram.com/saranhomtako/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://www.facebook.com/saran.homtako/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+                <a href="https://line.me/ti/p/~ooooooo20" target="_blank" rel="noopener noreferrer" aria-label="LINE">
+                    <svg class="icon-line" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+                    </svg>
+                </a>
+
+                <a href="#contact" aria-label="Contact Form">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+
+                <div class="btn-group">
+                    <a href="#contact" class="btn">Hire</a>
+                </div>
+        </div>
+        <div class="home-img">
+                    <img src="images/Saran.png" alt="">
+                </div>
+    </section>
+
+    <section class="about" id="about">
+        <!-- โหมดย่อ (ภาพที่ 2) -->
+        <div class="about-preview" id="about-preview">
+            <div class="about-img">
+                <img src="images/received_563773949453655.jpeg" alt="Saran">
+            </div>
+
+            <div class="about-content">
+                <h2>About <span>Me</span></h2>
+                <p>สวัสดีครับ ผม ศรัณย์ หอมตะโก นักศึกษาชั้นปีที่ 3 สาขาออกแบบสื่อดิจิทัล 
+                เอกเกมและแอนิเมชัน มทร.รัตนโกสินทร์ สนใจด้านการพัฒนาเกม 3D, งานปั้นโมเดล/เท็กซ์เจอร์ 
+                และการออกแบบระบบเกมเพลย์ที่เน้นความสนุกและเอกลักษณ์ทางภาพ</p>
+                <button type="button" class="btn" id="read-more-btn">Read More</button>
+            </div>
+        </div>
+
+        <!-- โหมดเต็ม (ภาพที่ 1 - ซ่อนไว้ก่อน) -->
+        <div class="about-full hidden" id="about-full">
+            <div class="about-full-header">
+                <div class="about-avatar">
+                    <img src="images/received_563773949453655.jpeg" alt="Saran">
+                </div>
+                <div class="about-full-bio">
+                    <h2>About <span>me</span></h2>
+                    <p>สวัสดีครับ ผม ศรัณย์ หอมตะโก นักศึกษาชั้นปีที่ 3 สาขาออกแบบสื่อดิจิทัล 
+                    เอกเกมและแอนิเมชัน มทร.รัตนโกสินทร์ สนใจด้านการพัฒนาเกม 3D, งานปั้นโมเดล/เท็กซ์เจอร์ 
+                    และการออกแบบระบบเกมเพลย์ที่เน้นความสนุกและเอกลักษณ์ทางภาพ</p>
+                </div>
+            </div>
+
+            <div class="about-detail-block">
+                <h3>EDUCATION</h3>
+                <p><strong>ปริญญาตรี:</strong> หลักสูตรเทคโนโลยีบัณฑิต สาขาวิชาออกแบบสื่อดิจิทัล (วิชาเอกเกมและแอนิเมชัน)<br>
+                มหาวิทยาลัยเทคโนโลยีราชมงคลรัตนโกสินทร์ (ชั้นปีที่ 3)</p>
+            </div>
+
+            <div class="about-detail-block">
+                <h3>Skill and Software</h3>
+                <div class="software-icons">
+                    <!-- เปลี่ยน src เป็นไฟล์ไอคอนในโฟลเดอร์ images/ ของคุณ -->
+                    <img src="images/Blender.png" alt="Blender" title="Blender">
+                    <img src="images/Unity.png" alt="Unity" title="Unity">
+                    <img src="images/Maya.png" alt="Autodesk Maya" title="Autodesk Maya">
+                </div>
+            </div>
+
+            <button type="button" class="btn" id="read-less-btn">Show Less</button>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-grid">
+            <article class="skill-card">
+                <div class="skill-head">
+                    <i class="fa-solid fa-cube" aria-hidden="true"></i>
+                    <h3>3D Modeling &amp; Sculpting</h3>
+                </div>
+                <p>ปั้นโมเดล Low/High Poly, งานพร็อพ, สัดส่วนตัวละคร และจัดระเบียบ UV สำหรับส่งเข้าเอนจิน</p>
+                <div class="skill-tags">
+                    <span>Autodesk Maya</span>
+                    <span>Blender</span>
+                    <span>Arnold</span>
+                </div>
+            </article>
+
+           <article class="skill-card">
+                <div class="skill-head">
+                    <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+                    <h3>AI-Assisted Game &amp; 3D Workflow</h3>
+                </div>
+                <p>ประยุกต์ใช้ AI ช่วยสร้างคอนเซปต์อาร์ต โมเดล 3D ต้นแบบ และเร่งความเร็วในการเขียนโค้ดกับดีบักระบบเกม</p>
+                <div class="skill-tags">
+                    <span>Tripo AI</span>
+                    <span>Prompt Engineering</span>
+                    <span>AI Code &amp; Debug</span>
+                </div>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-head">
+                    <i class="fa-solid fa-gamepad" aria-hidden="true"></i>
+                    <h3>Game Prototyping</h3>
+                </div>
+                <p>ต่อระบบการเคลื่อนที่ กล้อง เกมเพลย์ต้นแบบ และทดสอบลูปการเล่นในเอนจิน</p>
+                <div class="skill-tags">
+                    <span>Unity</span>
+                    <span>C#</span>
+                    <span>Rigging</span>
+                </div>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-head">
+                    <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                    <h3>UI / UX &amp; Wireframe</h3>
+                </div>
+                <p>วางโฟลว์ผู้ใช้งาน ทำหน้าเมนู HUD และต้นแบบอินเทอร์เฟซก่อนลงมือทำจริง</p>
+                <div class="skill-tags">
+                    <span>Figma</span>
+                    <span>FigJam</span>
+                    <span>HUD Layout</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2 class="heading">Project</h2>
+
+        <!-- แท็บกรองหมวดหมู่ -->
+        <div class="project-filters" role="tablist" aria-label="Project categories">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="environment">3D Environment</button>
+            <button type="button" class="filter-btn" data-filter="model">3D Model</button>
+            <button type="button" class="filter-btn" data-filter="game">Game</button>
+            <button type="button" class="filter-btn" data-filter="character">Character</button>
+        </div>
+
+        <!-- กริดการ์ด 3 คอลัมน์แบบภาพแรก -->
+        <div class="projects-grid">
+            <article class="project-card-light"
+                data-category="environment"
+                data-title="Underwater museum"
+                data-desc="ฉากพิพิธภัณฑ์ใต้น้ำ จัดแสงและบรรยากาศสำหรับงาน 3D Environment"
+                data-img="images/project.jpg">
+                <img src="images/project.jpg" alt="Underwater museum">
+                <h3>Underwater museum</h3>
+                <button type="button" class="btn-details">View Details</button>
+            </article>
+
+            <article class="project-card-light"
+                data-category="model"
+                data-title="Statue woman low poly"
+                data-desc="โมเดลรูปปั้นสตรีแบบ Low Poly พร้อมจัดสัดส่วนและเตรียม UV"
+                data-img="images/project1.png">
+                <img src="images/project1.png" alt="Statue woman low poly">
+                <h3>Statue woman low poly</h3>
+                <button type="button" class="btn-details">View Details</button>
+            </article>
+
+            <article class="project-card-light"
+                data-category="model"
+                data-title="Ceramic Shards"
+                data-desc="ชุดเศษภาชนะเซรามิกสำหรับประกอบฉากโบราณคดีและพร็อพ"
+                data-img="images/project2.PNG">
+                <img src="images/project2.PNG" alt="Ceramic Shards">
+                <h3>Ceramic Shards</h3>
+                <button type="button" class="btn-details">View Details</button>
+            </article>
+
+            <article class="project-card-light"
+                data-category="game"
+                data-title="Project 4"
+                data-desc="รายละเอียดโปรเจกต์เกม เครื่องมือที่ใช้ และบทบาทที่รับผิดชอบ"
+                data-img="images/project3.jpg">
+                <img src="images/project3.jpg" alt="Project 4">
+                <h3>Project 4</h3>
+                <button type="button" class="btn-details">View Details</button>
+            </article>
+
+            <article class="project-card-light"
+                data-category="environment"
+                data-title="Project 5"
+                data-desc="รายละเอียดงานฉากหรือพร็อพเพิ่มเติม"
+                data-img="images/project4.jpg">
+                <img src="images/project4.jpg" alt="Project 5">
+                <h3>Project 5</h3>
+                <button type="button" class="btn-details">View Details</button>
+            </article>
+
+            <article class="project-card-light"
+                data-category="game"
+                data-title="Project 6"
+                data-desc="รายละเอียดต้นแบบเกมหรือระบบโต้ตอบ"
+                data-img="images/project5.png">
+                <img src="images/project5.png" alt="Project 6">
+                <h3>Project 6</h3>
+                <button type="button" class="btn-details">View Details</button>
+            </article>
+        </div>
+
+        <!-- หน้าต่างดูรายละเอียดเมื่อกด View Details -->
+        <div class="project-modal hidden" id="project-modal" aria-hidden="true">
+            <div class="project-modal-backdrop" id="modal-backdrop"></div>
+            <div class="project-modal-box">
+                <button type="button" class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+                <img id="modal-img" src="" alt="">
+                <h3 id="modal-title"></h3>
+                <p id="modal-desc"></p>
+            </div>
+        </div>
+    </section>
+
+        <section class="contact" id="contact">
+            <h2 class="heading">Contact <span>Me</span></h2>
+
+            <form action="#">
+                <div class="input-group">
+                    <div class="input-box">
+                        <input type="text"
+                        placeholder="Full Name">
+                        <input type="email"
+                        placeholder="Email">
+                    </div>
+                    <div class="input-box">
+                        <input type="number"
+                        placeholder="Phone Number">
+                        <input type="text"
+                        placeholder="Subject">
+                    </div>
+                </div>
+
+                <div class="input-group-2">
+                    <textarea name="" id=""
+                    placeholder="Your Massage"></textarea>
+                    <input type="submit" value="Send Massage" class="btn">
+                </div>
+
+            </form>
+        </section>
+
+        <footer class="footer">
+            <div class="social-icons">
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                     <a href="#">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                     <a href="#">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                     <a href="#">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
+
+                <ul class="list">
+                    <li>
+                        <a href="#">FAQ</a>
+                    </li>
+
+                    <li>
+                        <a href="#project">Project</a>
+                    </li>
+
+                    <li>
+                        <a href="#about">About Me</a>
+                    </li>
+
+                    <li>
+                        <a href="#skills">Skill</a>
+                    </li>
+
+                    <li>
+                        <a href="#contact">Contact</a>
+                    </li>
+                </ul>
+
+                <p class="copyright">
+                    @ Saran Homtako | All Rights Reserved
+                </p>
+        </footer>
+
+    <script src="js/script.js"></script>
+
+
+
+</body>
+</html>
